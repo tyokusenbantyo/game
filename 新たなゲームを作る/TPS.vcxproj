@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{6083d300-377a-4a8c-a024-372ac0c2b9cf}</ProjectGuid>
+    <RootNamespace>TPS</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>c:\DxLib_VC\プロジェクトに追加すべきファイル_VC用;$(ProjectDir)src\effekseer</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Attack\Attack.cpp" />
+    <ClCompile Include="src\Attack\Attackmanager.cpp" />
+    <ClCompile Include="src\Background\Background.cpp" />
+    <ClCompile Include="src\Background\sky.cpp" />
+    <ClCompile Include="src\calc\calc.cpp" />
+    <ClCompile Include="src\Camera\CameraManager.cpp" />
+    <ClCompile Include="src\Camera\ClearCamera.cpp" />
+    <ClCompile Include="src\Camera\DebugCamera.cpp" />
+    <ClCompile Include="src\Camera\EventCamera.cpp" />
+    <ClCompile Include="src\Camera\GameoverCamera.cpp" />
+    <ClCompile Include="src\Camera\PauseCamera.cpp" />
+    <ClCompile Include="src\Camera\PlayCamera.cpp" />
+    <ClCompile Include="src\Camera\StartCamera.cpp" />
+    <ClCompile Include="src\Camera\Titlecamera.cpp" />
+    <ClCompile Include="src\Cart\Cart.cpp" />
+    <ClCompile Include="src\Collision\CollisionManager.cpp" />
+    <ClCompile Include="src\debug\debug.cpp" />
+    <ClCompile Include="src\debug\debugStr.cpp" />
+    <ClCompile Include="src\enemy\enemy_slime.cpp" />
+    <ClCompile Include="src\enemy\enemy_goblin.cpp" />
+    <ClCompile Include="src\enemy\enemy_skull.cpp" />
+    <ClCompile Include="src\enemy\enemy_robo.cpp" />
+    <ClCompile Include="src\enemy\EnemyBase.cpp" />
+    <ClCompile Include="src\enemy\enemymanager.cpp" />
+    <ClCompile Include="src\field\field.cpp" />
+    <ClCompile Include="src\FrameRate\FrameRate.cpp" />
+    <ClCompile Include="src\Hit\HIt.cpp" />
+    <ClCompile Include="src\Input\Input.cpp" />
+    <ClCompile Include="src\Main.cpp" />
+    <ClCompile Include="src\material\Material_slime.cpp" />
+    <ClCompile Include="src\material\Material_goblin.cpp" />
+    <ClCompile Include="src\material\Material_skull.cpp" />
+    <ClCompile Include="src\material\Material_robo.cpp" />
+    <ClCompile Include="src\material\MaterialBase.cpp" />
+    <ClCompile Include="src\material\MaterialManager.cpp" />
+    <ClCompile Include="src\Player\Player.cpp" />
+    <ClCompile Include="src\PowerUP\Powerup.cpp" />
+    <ClCompile Include="src\Scene\ClearScene.cpp" />
+    <ClCompile Include="src\Scene\PlayScene.cpp" />
+    <ClCompile Include="src\Scene\Result.cpp" />
+    <ClCompile Include="src\Scene\SceneBase.cpp" />
+    <ClCompile Include="src\Scene\SceneManager.cpp" />
+    <ClCompile Include="src\Scene\TitleScene.cpp" />
+    <ClCompile Include="src\shot\shot.cpp" />
+    <ClCompile Include="src\shot\enemyshot.cpp" />
+    <ClCompile Include="src\shot\shot2.cpp" />
+    <ClCompile Include="src\shot\shot3.cpp" />
+    <ClCompile Include="src\shot\shot4.cpp" />
+    <ClCompile Include="src\shot\shotbase.cpp" />
+    <ClCompile Include="src\shot\shotmanager.cpp" />
+    <ClCompile Include="src\system\Data.cpp" />
+    <ClCompile Include="src\system\effekseer.cpp" />
+    <ClCompile Include="src\system\Loading.cpp" />
+    <ClCompile Include="src\system\option.cpp" />
+    <ClCompile Include="src\system\Pause.cpp" />
+    <ClCompile Include="src\system\PlayData.cpp" />
+    <ClCompile Include="src\system\SoundManager.cpp" />
+    <ClCompile Include="src\system\TitleUI.cpp" />
+    <ClCompile Include="src\system\UI.cpp" />
+    <ClCompile Include="src\Title_BackGround\title_background.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Attack\Attack.h" />
+    <ClInclude Include="src\Attack\Attackmanager.h" />
+    <ClInclude Include="src\Background\Background.h" />
+    <ClInclude Include="src\Background\sky.h" />
+    <ClInclude Include="src\calc\calc.h" />
+    <ClInclude Include="src\Camera\CameraManager.h" />
+    <ClInclude Include="src\Camera\ClearCamera.h" />
+    <ClInclude Include="src\Camera\DebugCamera.h" />
+    <ClInclude Include="src\Camera\EventCamera.h" />
+    <ClInclude Include="src\Camera\GameoverCamera.h" />
+    <ClInclude Include="src\Camera\PauseCamera.h" />
+    <ClInclude Include="src\Camera\PlayCamera.h" />
+    <ClInclude Include="src\Camera\StartCamera.h" />
+    <ClInclude Include="src\Camera\TitleCamera.h" />
+    <ClInclude Include="src\Cart\Cart.h" />
+    <ClInclude Include="src\Collision\CollisionManager.h" />
+    <ClInclude Include="src\Common.h" />
+    <ClInclude Include="src\debug\debug.h" />
+    <ClInclude Include="src\debug\debugStr.h" />
+    <ClInclude Include="src\enemy\enemy_slime.h" />
+    <ClInclude Include="src\enemy\enemy_goblin.h" />
+    <ClInclude Include="src\enemy\enemy_skull.h" />
+    <ClInclude Include="src\enemy\enemy_robo.h" />
+    <ClInclude Include="src\enemy\EnemyBase.h" />
+    <ClInclude Include="src\enemy\enemymanager.h" />
+    <ClInclude Include="src\field\field.h" />
+    <ClInclude Include="src\FrameRate\FrameRate.h" />
+    <ClInclude Include="src\Hit\Hit.h" />
+    <ClInclude Include="src\Input\Input.h" />
+    <ClInclude Include="src\material\Material_slime.h" />
+    <ClInclude Include="src\material\Material_goblin.h" />
+    <ClInclude Include="src\material\Material_skull.h" />
+    <ClInclude Include="src\material\Material_robo.h" />
+    <ClInclude Include="src\material\MaterialBase.h" />
+    <ClInclude Include="src\material\MaterialManager.h" />
+    <ClInclude Include="src\Player\Player.h" />
+    <ClInclude Include="src\PowerUP\Powerup.h" />
+    <ClInclude Include="src\Scene\ClearScene.h" />
+    <ClInclude Include="src\Scene\PlayScene.h" />
+    <ClInclude Include="src\Scene\Result.h" />
+    <ClInclude Include="src\Scene\SceneBase.h" />
+    <ClInclude Include="src\Scene\SceneManager.h" />
+    <ClInclude Include="src\Scene\TitleScene.h" />
+    <ClInclude Include="src\shot\shot.h" />
+    <ClInclude Include="src\shot\enemyshot.h" />
+    <ClInclude Include="src\shot\shot2.h" />
+    <ClInclude Include="src\shot\shot3.h" />
+    <ClInclude Include="src\shot\shot4.h" />
+    <ClInclude Include="src\shot\shotbase.h" />
+    <ClInclude Include="src\shot\shotmanager.h" />
+    <ClInclude Include="src\system\Data.h" />
+    <ClInclude Include="src\system\effekseer.h" />
+    <ClInclude Include="src\system\Loading.h" />
+    <ClInclude Include="src\system\option.h" />
+    <ClInclude Include="src\system\Pause.h" />
+    <ClInclude Include="src\system\PlayData.h" />
+    <ClInclude Include="src\system\SoundManager.h" />
+    <ClInclude Include="src\system\TitleUI.h" />
+    <ClInclude Include="src\system\UI.h" />
+    <ClInclude Include="src\Title_BackGround\title_background.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

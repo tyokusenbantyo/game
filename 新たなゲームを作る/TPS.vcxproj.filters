@@ -1,0 +1,444 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ソース ファイル\calc">
+      <UniqueIdentifier>{a42ed649-22c3-4068-bc62-3717dd4a210e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Title">
+      <UniqueIdentifier>{457db678-be13-48fd-9471-b96ed287aecb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Title\model">
+      <UniqueIdentifier>{8d89b313-0a05-4a90-8754-707f0eac455a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Title\UI">
+      <UniqueIdentifier>{54249e7e-c40c-4d70-8913-33d3064b5f64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Title\lib">
+      <UniqueIdentifier>{61440abf-1f0a-42f8-9b98-055c6eabcbf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game">
+      <UniqueIdentifier>{d3b18ebc-f783-4c1d-85a3-7737b2cf7d84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Player">
+      <UniqueIdentifier>{e384cb69-02d4-453b-ad37-7d8bb03913d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Background">
+      <UniqueIdentifier>{fa18f3d8-f89d-4fb2-88d6-b536a6cb00fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Collision">
+      <UniqueIdentifier>{6edb55ef-6ebe-4b27-9575-44f84f552a63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\System">
+      <UniqueIdentifier>{27f28a78-c4c1-498d-8098-df74cd23101e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Hit">
+      <UniqueIdentifier>{24105ae1-d7e8-4f05-8ced-cd48184aa788}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Attack">
+      <UniqueIdentifier>{e6f498df-4e6a-403b-83c1-dfb3e74ea03e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Material">
+      <UniqueIdentifier>{26484a87-41cf-478d-bc8c-740bcdfae2de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\PowerUp">
+      <UniqueIdentifier>{9e3c9e27-beb1-4903-aead-72a4d5eddffb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Cart">
+      <UniqueIdentifier>{4becfba7-a023-427a-8230-89a57281ea11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Camera">
+      <UniqueIdentifier>{f6ef5c74-14d5-49ae-8763-5d8b46c2f5c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Debug">
+      <UniqueIdentifier>{8bfcbaf8-0965-4216-8223-1e7f5fe3b532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Enemy">
+      <UniqueIdentifier>{c651f88e-7e3e-4eb1-8ad7-08aeac1c2d60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Input">
+      <UniqueIdentifier>{94544b57-6c78-4fc6-868e-50a39e168f2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Shot">
+      <UniqueIdentifier>{b043a201-2f42-45e5-ba7a-7d7612625a39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\game\Scene">
+      <UniqueIdentifier>{41201cb1-29c4-4833-9272-d5cb51b07a6a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Camera\PlayCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\debug\debug.cpp">
+      <Filter>ソース ファイル\Title\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Player\Player.cpp">
+      <Filter>ソース ファイル\game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\CameraManager.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\PlayScene.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\SceneManager.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\DebugCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Background\Background.cpp">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\TitleScene.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\Result.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shot.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shotmanager.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\enemy_slime.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\enemymanager.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Collision\CollisionManager.cpp">
+      <Filter>ソース ファイル\game\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Hit\HIt.cpp">
+      <Filter>ソース ファイル\game\Hit</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\SoundManager.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Background\sky.cpp">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Input\Input.cpp">
+      <Filter>ソース ファイル\game\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\calc\calc.cpp">
+      <Filter>ソース ファイル\calc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Attack\Attack.cpp">
+      <Filter>ソース ファイル\game\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Attack\Attackmanager.cpp">
+      <Filter>ソース ファイル\game\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\enemy_goblin.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\enemy_skull.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\enemy_robo.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FrameRate\FrameRate.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\Material_slime.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\MaterialManager.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\field\field.cpp">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\UI.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PowerUP\Powerup.cpp">
+      <Filter>ソース ファイル\game\PowerUp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\effekseer.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\enemyshot.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\EventCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\Material_goblin.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\Material_skull.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\debug\debugStr.cpp">
+      <Filter>ソース ファイル\game\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\Material_robo.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Title_BackGround\title_background.cpp">
+      <Filter>ソース ファイル\Title\model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\Titlecamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\TitleUI.cpp">
+      <Filter>ソース ファイル\Title\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\Pause.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\PauseCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shot2.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shot3.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shot4.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\StartCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\GameoverCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera\ClearCamera.cpp">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\ClearScene.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\option.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\enemy\EnemyBase.cpp">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\Loading.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\Data.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\material\MaterialBase.cpp">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shot\shotbase.cpp">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\PlayData.cpp">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cart\Cart.cpp">
+      <Filter>ソース ファイル\game\Cart</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\SceneBase.cpp">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Camera\PlayCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\debug\debug.h">
+      <Filter>ソース ファイル\Title\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Player\Player.h">
+      <Filter>ソース ファイル\game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\CameraManager.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\PlayScene.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\SceneManager.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\DebugCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Background\Background.h">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\TitleScene.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\Result.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shot.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shotmanager.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\enemy_slime.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\enemymanager.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Collision\CollisionManager.h">
+      <Filter>ソース ファイル\game\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Hit\Hit.h">
+      <Filter>ソース ファイル\game\Hit</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\SoundManager.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Background\sky.h">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Input\Input.h">
+      <Filter>ソース ファイル\game\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\calc\calc.h">
+      <Filter>ソース ファイル\calc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Common.h">
+      <Filter>ソース ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Attack\Attack.h">
+      <Filter>ソース ファイル\game\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Attack\Attackmanager.h">
+      <Filter>ソース ファイル\game\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\enemy_goblin.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\enemy_skull.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\enemy_robo.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FrameRate\FrameRate.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\Material_slime.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\MaterialManager.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\field\field.h">
+      <Filter>ソース ファイル\game\Background</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\UI.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\effekseer.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PowerUP\Powerup.h">
+      <Filter>ソース ファイル\game\PowerUp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\enemyshot.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\EventCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\Material_goblin.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\Material_skull.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\debug\debugStr.h">
+      <Filter>ソース ファイル\game\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\Material_robo.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Title_BackGround\title_background.h">
+      <Filter>ソース ファイル\Title\model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\TitleCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\TitleUI.h">
+      <Filter>ソース ファイル\Title\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\Pause.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\PauseCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shot2.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shot3.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shot4.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\StartCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\GameoverCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera\ClearCamera.h">
+      <Filter>ソース ファイル\game\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\ClearScene.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\option.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\enemy\EnemyBase.h">
+      <Filter>ソース ファイル\game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\Loading.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\Data.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\material\MaterialBase.h">
+      <Filter>ソース ファイル\game\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shot\shotbase.h">
+      <Filter>ソース ファイル\game\Shot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\PlayData.h">
+      <Filter>ソース ファイル\game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cart\Cart.h">
+      <Filter>ソース ファイル\game\Cart</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene\SceneBase.h">
+      <Filter>ソース ファイル\game\Scene</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

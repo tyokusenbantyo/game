@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TPS", "TPS.vcxproj", "{6083D300-377A-4A8C-A024-372AC0C2B9CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Debug|x64.ActiveCfg = Debug|x64
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Debug|x64.Build.0 = Debug|x64
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Debug|x86.ActiveCfg = Debug|Win32
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Debug|x86.Build.0 = Debug|Win32
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Release|x64.ActiveCfg = Release|x64
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Release|x64.Build.0 = Release|x64
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Release|x86.ActiveCfg = Release|Win32
+		{6083D300-377A-4A8C-A024-372AC0C2B9CF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {260646A7-86CC-4A27-A48D-5AA82CD75CC2}
+	EndGlobalSection
+EndGlobal
